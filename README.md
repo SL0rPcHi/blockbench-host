@@ -48,6 +48,12 @@ Use this command to launch the web app locally:
 Now you can open the web app in your browser under http://localhost:3000
 
 
+### Deploy to GitHub Pages
+Enable **GitHub Actions** as the Pages build and deployment source in the repository's Pages settings, and leave the custom domain field empty to use the default GitHub Pages URL.
+
+The Pages workflow deploys on pushes to `master` or when manually dispatched. It builds the web app, PWA service worker, and API docs, then publishes only those static site files. The app and PWA use relative paths and work from the repository's project-page URL.
+
+
 ## Plugins
 
 Blockbench supports Javascript-based plugins. Learn more about creating plugins on [https://www.blockbench.net/wiki/docs/plugin](https://www.blockbench.net/wiki/docs/plugin).
